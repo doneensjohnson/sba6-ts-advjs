@@ -1,0 +1,33 @@
+export class Product {
+  id: number;
+  title: string;
+  category: string;
+  price: number;
+  discountPercentage: number;
+
+  constructor(
+    id: number,
+    title: string,
+    category: string,
+    price: number,
+    discountPercentage: number,
+  ) {
+    this.id = id;
+    this.title = title;
+    this.category = category;
+    this.price = price;
+    this.discountPercentage = discountPercentage;
+  }
+
+  displayDetails(): string {
+    return `${this.id} 
+    is for ${this.title} 
+    in ${this.category} 
+    costs $${this.price} 
+    and has a discount of $${this.discountPercentage}`;
+  }
+
+  getPriceWithDiscount(): number {
+    return this.price - (this.price * this.discountPercentage / 100);
+  }
+}
