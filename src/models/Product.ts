@@ -37,4 +37,5 @@ export class Product {
   getPriceWithTax(): number {
     return this.price - (this.price * this.taxPercentage) / 100;
   }
+  
 }

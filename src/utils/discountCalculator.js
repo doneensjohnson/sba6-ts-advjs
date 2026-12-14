@@ -1,0 +1,6 @@
+import { Product } from "../models/Product.js";
+// calculateDiscount()
+export function calculateDiscount(product) {
+    return product.price * (product.discountPercentage / 100);
+}
+//# sourceMappingURL=discountCalculator.js.map
